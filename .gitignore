@@ -58,3 +58,4 @@ logs/
 
 set_env.sh
 issues/**
+*.sarif
