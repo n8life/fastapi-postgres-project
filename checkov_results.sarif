@@ -1,0 +1,16 @@
+HTTP/2 400 
+date: Sat, 07 Mar 2026 02:31:57 GMT
+content-type: application/json
+content-length: 99
+x-request-id: 78e6d02b-9098-4a29-93eb-aa7ffe70d435
+cache-control: no-cache, no-store, max-age=0, must-revalidate
+pragma: no-cache
+expires: 0
+strict-transport-security: max-age=31536000 ; includeSubDomains
+referrer-policy: no-referrer
+x-envoy-upstream-service-time: 162
+server: envoy
+via: 1.1 google
+alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+
+{"Message":"id must match the regexp \"^[a-zA-Z0-9_-]{22}$\" but got value \"null\"","Status":400}
