@@ -15,6 +15,7 @@ dependencies = [
     "werkzeug>=3.1.5",
     "paramiko>=3.4.0",
     "pynacl>=1.6.2",
+    "cryptography==46.0.3",
 ]
 
 [dependency-groups]
