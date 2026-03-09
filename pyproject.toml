@@ -5,7 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "asyncpg>=0.30.0",
+    "asyncpg>=0.31.0",
     "fastapi>=0.121.1",
     "sqlalchemy>=2.0.0",
     "uvicorn>=0.38.0",
@@ -15,6 +15,7 @@ dependencies = [
     "werkzeug>=3.1.5",
     "paramiko>=3.4.0",
     "pynacl>=1.6.2",
+    "cryptography>=44.0.0",
 ]
 
 [dependency-groups]
